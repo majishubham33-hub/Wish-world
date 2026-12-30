@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A New Year 2027 surprise for you</title>
+<meta name="description" content="Someone made you an animated Happy New Year 2027 wish. Open your surprise.">
+<meta name="theme-color" content="#07040f">
+<meta property="og:title" content="🎁 A New Year 2027 surprise for you">
+<meta property="og:description" content="Open it to see who sent it.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="wish">
+<canvas id="sky" aria-hidden="true"></canvas>
+<button id="sound" class="sound" aria-pressed="false" hidden>🔇 Music off</button>
+<main>
+  <section id="gate">
+    <p class="lead"><span data-to></span>, a surprise is waiting for you</p>
+    <div class="gift" aria-hidden="true"><div class="lid"><i></i></div><div class="box"></div></div>
+    <button id="open" class="btn gold">OPEN YOUR NEW YEAR SURPRISE</button>
+  </section>
+  <section id="reveal" hidden>
+    <div class="year" data-text="2027">2027</div>
+    <article class="glass card">
+      <p id="kicker"></p>
+      <h1 data-to></h1>
+      <p id="message"></p>
+      <p class="sign">With wishes from <strong data-from></strong></p>
+    </article>
+    <div class="share">
+      <button class="btn" data-share="copy">Copy Link</button>
+      <button class="btn" data-share="whatsapp">WhatsApp</button>
+      <button class="btn" data-share="instagram">Instagram</button>
+      <button class="btn" data-share="facebook">Facebook</button>
+      <button class="btn" data-share="native">More apps</button>
+    </div>
+    <p id="status" role="status"></p>
+    <button id="again" class="btn">Play again</button>
+    <a class="btn gold" href="index.html">Create your own wish</a>
+  </section>
+</main>
+<noscript><p>Please turn on JavaScript to open your surprise.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>

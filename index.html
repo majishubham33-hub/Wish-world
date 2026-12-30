@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NEW YEAR 2027 – WISH WORLD | Personalized Happy New Year Wishes</title>
+<meta name="description" content="Create a free animated Happy New Year 2027 wish with your name and theirs. Share it on WhatsApp, Instagram or Facebook. No login needed.">
+<meta name="theme-color" content="#07040f">
+<meta property="og:title" content="NEW YEAR 2027 – WISH WORLD">
+<meta property="og:description" content="Create an animated New Year wish for someone special.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+<canvas id="sky" aria-hidden="true"></canvas>
+<main>
+  <header class="hero rise">
+    <p class="brand">NEW YEAR 2027 – WISH WORLD</p>
+    <div class="year" data-text="2027" aria-label="2027">2027</div>
+    <h1>Happy New Year 2027</h1>
+    <p>Put two names together and send a surprise that opens with fireworks.</p>
+  </header>
+  <form id="maker" class="glass rise">
+    <label for="from">Your Name</label>
+    <input id="from" maxlength="24" required autocomplete="given-name">
+    <label for="to">Receiver's Name</label>
+    <input id="to" maxlength="24" required autocomplete="off">
+    <fieldset>
+      <legend>Wish Category</legend>
+      <label class="chip"><input type="radio" name="type" value="love" checked><span>❤️ Love Wish (BF-GF)</span></label>
+      <label class="chip"><input type="radio" name="type" value="bff"><span>💖 Best Friend (BFF)</span></label>
+      <label class="chip"><input type="radio" name="type" value="friend"><span>🫂 Friendship</span></label>
+      <label class="chip"><input type="radio" name="type" value="family"><span>👨‍👩‍👧 Family</span></label>
+      <label class="chip"><input type="radio" name="type" value="special"><span>✨ Special Person</span></label>
+    </fieldset>
+    <button class="btn gold" type="submit">CREATE YOUR WISH ✨</button>
+  </form>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
